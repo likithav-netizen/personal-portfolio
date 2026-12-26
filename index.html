@@ -1,13 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Likitha | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
 <nav>
     <h2>LIKITHA</h2>
 
-    <button class="menu-btn" type="button">
-        ☰
-    </button>
-    <head>
-        <link rel="stylesheet"
-        href="style.css">
-    </head>
+    <button class="menu-btn" type="button">☰</button>
 
     <div class="nav-links">
         <a href="#home">Home</a>
@@ -16,40 +21,68 @@
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
-        <section class="section" id="contact">
+    </div>
+</nav>
 
+<section class="section" id="home">
+    <h1>Hello, I'm Likitha!</h1>
+    <h3>BCA Student | Aspiring Web Developer</h3>
+    <p>Welcome to my personal portfolio website.</p>
+</section>
+
+<section class="section" id="about">
+    <h2>About Me</h2>
+    <p>I am a BCA student passionate about technology,
+    programming and web development.</p>
+</section>
+
+<section class="section" id="education">
+    <h2>Education</h2>
+    <p>Bachelor of Computer Applications (BCA)</p>
+    <p>Currently pursuing 3rd Year</p>
+    <p>Graduation: 2027</p>
+</section>
+
+<section class="section" id="skills">
+    <h2>My Skills</h2>
+    <p>HTML | CSS | JavaScript | Python | SQL</p>
+</section>
+
+<section class="section" id="projects">
+    <h2>My Projects</h2>
+
+    <h3>Phishing Email Detector</h3>
+    <p>A machine learning project that detects
+    suspicious and legitimate emails.</p>
+
+    <h3>Personal Portfolio Website</h3>
+    <p>A personal website developed using HTML,
+    CSS and JavaScript.</p>
+</section>
+
+<section class="section" id="contact">
     <h2>Contact Me</h2>
-
     <p>Feel free to contact me!</p>
 
     <form id="contactForm">
+        <input type="text" id="name"
+        placeholder="Enter Your Name" required>
 
-        <input
-            type="text"
-            id="name"
-            placeholder="Enter Your Name"
-            required>
+        <input type="email" id="email"
+        placeholder="Enter Your Email" required>
 
-        <input
-            type="email"
-            id="email"
-            placeholder="Enter Your Email"
-            required>
-
-        <textarea
-            id="message"
-            placeholder="Enter Your Message"
-            required></textarea>
+        <textarea id="message"
+        placeholder="Enter Your Message" required></textarea>
 
         <button type="submit" class="submit-btn">
             Send Message
         </button>
-
     </form>
 
     <p id="formMessage"></p>
-    <body><script src="script.js"></script>
-    </body>
 </section>
-    </div>
-</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>
