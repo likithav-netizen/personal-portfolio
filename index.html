@@ -3,86 +3,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Likitha | Personal Portfolio</title>
+    <title>Likitha | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<nav>
-    <h2>LIKITHA</h2>
+<!-- HOME PAGE -->
+<section id="home">
+    <div class="home-content">
+        <p class="welcome">WELCOME TO MY WORLD</p>
+        <h1>Welcome to My Portfolio</h1>
+        <h2>I'm <span>Likitha</span></h2>
+        <p>BCA Student | Aspiring Web Developer</p>
 
-    <button class="menu-btn" type="button">☰</button>
-
-    <div class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </div>
-</nav>
-
-<section class="section" id="home">
-    <h1>Hello, I'm Likitha!</h1>
-    <h3>BCA Student | Aspiring Web Developer</h3>
-    <p>Welcome to my personal portfolio website.</p>
-</section>
-
-<section class="section" id="about">
-    <h2>About Me</h2>
-    <p>I am a BCA student passionate about technology,
-    programming and web development.</p>
-</section>
-
-<section class="section" id="education">
-    <h2>Education</h2>
-    <p>Bachelor of Computer Applications (BCA)</p>
-    <p>Currently pursuing 3rd Year</p>
-    <p>Graduation: 2027</p>
-</section>
-
-<section class="section" id="skills">
-    <h2>My Skills</h2>
-    <p>HTML | CSS | JavaScript | Python | SQL</p>
-</section>
-
-<section class="section" id="projects">
-    <h2>My Projects</h2>
-
-    <h3>Phishing Email Detector</h3>
-    <p>A machine learning project that detects
-    suspicious and legitimate emails.</p>
-
-    <h3>Personal Portfolio Website</h3>
-    <p>A personal website developed using HTML,
-    CSS and JavaScript.</p>
-</section>
-
-<section class="section" id="contact">
-    <h2>Contact Me</h2>
-    <p>Feel free to contact me!</p>
-
-    <form id="contactForm">
-        <input type="text" id="name"
-        placeholder="Enter Your Name" required>
-
-        <input type="email" id="email"
-        placeholder="Enter Your Email" required>
-
-        <textarea id="message"
-        placeholder="Enter Your Message" required></textarea>
-
-        <button type="submit" class="submit-btn">
-            Send Message
+        <button onclick="showPortfolio()">
+            Explore My Portfolio →
         </button>
-    </form>
-
-    <p id="formMessage"></p>
+    </div>
 </section>
 
-<script src="script.js"></script>
+<!-- INFORMATION PAGE -->
+<div id="portfolio">
+
+    <nav>
+        <h2>LIKITHA<span>.</span></h2>
+        <a href="#" onclick="showHome()">Home</a>
+    </nav>
+
+    <section class="section" id="about">
+        <p class="small-title">GET TO KNOW ME</p>
+        <h2>About Me</h2>
+        <p>
+            Hello! I'm Likitha, a third-year BCA student
+            passionate about technology, web development
+             I love learning new
+            skills and creating innovative projects.
+        </p>
+    </section>
+
+    <section class="section" id="education">
+        <p class="small-title">MY ACADEMIC JOURNEY</p>
+        <h2>Education</h2>
+        <div class="info-card">
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>Currently Pursuing - 3rd Year</p>
+            <p>Expected Graduation: 2027</p>
+        </div>
+    </section>
+
+    <section class="section" id="skills">
+        <p class="small-title">WHAT I CAN DO</p>
+        <h2>My Skills</h2>
+        <div class="cards">
+            <div class="info-card">HTML</div>
+            <div class="info-card">CSS</div>
+            <div class="info-card">JavaScript</div>
+            <div class="info-card">Python</div>
+            <div class="info-card">SQL</div>
+        </div>
+    </section>
+
+    <section class="section" id="projects">
+        <p class="small-title">MY WORK</p>
+        <h2>My Projects</h2>
+
+        <div class="info-card project-card">
+            <h3>Phishing Email Detector</h3>
+            <p>
+                A Machine Learning project that identifies
+                suspicious and legitimate emails using
+                Python, Scikit-learn and Flask.
+            </p>
+        </div>
+
+        <div class="info-card project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A professional personal portfolio website
+                developed using HTML, CSS and JavaScript.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <p class="small-title">LET'S CONNECT</p>
+        <h2>Contact Me</h2>
+        <div class="info-card">
+            <p>Email: likithav2424@gmail.com</p>
+            <p>GitHub: https://github.com/likithav-netizen/p>
+            <p>LinkedIn:https://www.linkedin.com/public-profile/settings/</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Likitha | All Rights Reserved</p>
+    </footer>
+
+</div>
+
+<script>
+function showPortfolio() {
+    document.getElementById("home").style.display = "none";
+    document.getElementById("portfolio").style.display = "block";
+    window.scrollTo(0, 0);
+}
+
+function showHome() {
+    document.getElementById("portfolio").style.display = "none";
+    document.getElementById("home").style.display = "flex";
+    window.scrollTo(0, 0);
+}
+</script>
 
 </body>
 </html>
